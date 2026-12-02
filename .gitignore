@@ -1,0 +1,20 @@
+# Generated artifacts (rebuild with ml/features.py, train.py, explain.py and backend/seed.py)
+ml/models/*.pkl
+ml/data/features.parquet
+database/*.db
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Node / frontend
+node_modules/
+frontend/dist/
+
+# Local environment
+.env
+*.log
+.DS_Store
